@@ -1,0 +1,99 @@
+{
+  "camera": "Google Pixel 9",
+  "capture_app": "Open Camera (Camera2 API)",
+  "cfa_pattern": "GBRG",
+  "raw_width_px": 4080,
+  "raw_height_px": 3072,
+  "binned_from_higher_resolution_sensor": true,
+  "focal_length_px": [
+    3045.849491867553,
+    4.616923555294818
+  ],
+  "focal_length_mm": [
+    6.9,
+    0.1
+  ],
+  "principal_point_x_px": [
+    1509.045950154988,
+    2.8059698501505634
+  ],
+  "principal_point_y_px": [
+    2065.800563232235,
+    2.68354607248153
+  ],
+  "distortion_k1": [
+    0.04175776211216609,
+    0.0017482607105945478
+  ],
+  "distortion_k2": [
+    -0.10811073045375152,
+    0.005566316329632592
+  ],
+  "distortion_p1": [
+    0.0011568778031124855,
+    0.00022821199061952895
+  ],
+  "distortion_p2": [
+    0.0012382301164042655,
+    0.0001955633354750665
+  ],
+  "reprojection_rms_px": [
+    0.9595147656753488,
+    0.0
+  ],
+  "n_calibration_images_used": 68,
+  "checkerboard_square_mm_measured": [
+    19.0,
+    0.5
+  ],
+  "mtf50_center_cy_per_px": [
+    0.3239033150132687,
+    0.06314279266913493
+  ],
+  "mtf50_corner_mean_cy_per_px": [
+    0.23805060747354026,
+    0.07610745230722143
+  ],
+  "mtf50_corner_worst_cy_per_px": [
+    0.18038076303517978,
+    0.030112070251762654
+  ],
+  "conversion_gain_dn_per_e": [
+    0.014761870690033362,
+    3.6899423953353896e-05
+  ],
+  "read_noise_e": [
+    57.76051172647779,
+    2.8880255863238897
+  ],
+  "dark_current_e_per_s": [
+    16.458032515710677,
+    0.3142511501832726
+  ],
+  "iso_of_noise_measurement": 22,
+  "black_level_dn": [
+    63.98412037037038,
+    0.013848552538350864
+  ],
+  "white_level_dn": 1023,
+  "vendor_noiseprofile_present": true,
+  "dynamic_range_stops": [
+    10.135379907119018,
+    0.07222483856542877
+  ],
+  "dynamic_range_criterion": "SNR = 1 at low end",
+  "delta_e_metric": "CIEDE2000",
+  "colorchecker_reference_set": "ColorChecker24 - After November 2014",
+  "delta_e_mean_before_ccm": [
+    12.342984897642744,
+    4.721375582126955
+  ],
+  "delta_e_mean_after_ccm": [
+    3.5348722098010854,
+    0.06330617600231156
+  ],
+  "delta_e_worst_after_ccm": [
+    11.187090271829334,
+    0.1257477781327769
+  ]
+}
