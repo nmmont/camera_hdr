@@ -1,0 +1,251 @@
+{
+  "_README": "EE 513 Project 3 Track A Deliverable Summary - RAW Burst HDR Pipeline",
+  "camera_characterization": {
+    "camera_name": "Google Pixel 9",
+    "cfa_pattern": "GBRG",
+    "black_level_dn": [
+      63.98412,
+      0.01385
+    ],
+    "white_level_dn": 1023.0,
+    "conversion_gain_dn_per_e": [
+      0.01476,
+      3.6899e-05
+    ],
+    "read_noise_e": [
+      57.76051,
+      2.88803
+    ]
+  },
+  "reference_c1": {
+    "type": "tripod_static_burst_average",
+    "n_frames": 20,
+    "per_frame_noise_std_norm": 0.00327,
+    "residual_noise_floor_norm": 0.00073
+  },
+  "operating_point": {
+    "alignment": {
+      "method": "coarse_to_fine_pyramid_phase_correlation",
+      "pyramid_levels": 4,
+      "fallback": "orb_ransac_homography"
+    },
+    "merge": {
+      "method": "frequency_domain_wiener_shrinkage",
+      "tile_size": 16,
+      "overlap": 0.5,
+      "k_thresh": 16.0
+    },
+    "tone_mapping": {
+      "global_method": "reinhard_luminance",
+      "local_method": "7_level_laplacian_pyramid_fusion",
+      "fusion_gains": [
+        1.0,
+        2.5
+      ],
+      "sigma_well_exp": 0.2
+    }
+  },
+  "evaluation_by_burst": {
+    "c2": {
+      "n_frames": 20,
+      "compared_against_c1": true,
+      "metrics": {
+        "single_frame_isp_gamma": {
+          "n_patches": 744.0,
+          "psnr_mean": 28.3912,
+          "psnr_std": 4.40133,
+          "ssim_mean": 0.73255,
+          "ssim_std": 0.13676
+        },
+        "linear_avg_gamma": {
+          "n_patches": 744.0,
+          "psnr_mean": 29.96849,
+          "psnr_std": 6.22925,
+          "ssim_mean": 0.8655,
+          "ssim_std": 0.15023
+        },
+        "robust_merge_gamma": {
+          "n_patches": 744.0,
+          "psnr_mean": 30.14771,
+          "psnr_std": 5.57783,
+          "ssim_mean": 0.83926,
+          "ssim_std": 0.1508
+        },
+        "robust_merge_global_reinhard": {
+          "n_patches": 744.0,
+          "psnr_mean": 26.14182,
+          "psnr_std": 4.14521,
+          "ssim_mean": 0.82672,
+          "ssim_std": 0.14837
+        },
+        "robust_merge_7lv_fusion": {
+          "n_patches": 744.0,
+          "psnr_mean": 20.23195,
+          "psnr_std": 2.60684,
+          "ssim_mean": 0.79005,
+          "ssim_std": 0.15404
+        }
+      },
+      "timing_ms": {
+        "image_shape": [
+          20,
+          3072,
+          4080
+        ],
+        "latency_end_to_end_local_ms": [
+          66033.0,
+          21083.24
+        ],
+        "latency_end_to_end_global_ms": [
+          63113.0,
+          19962.59
+        ],
+        "latency_alignment_ms": [
+          5758.25,
+          2560.84
+        ],
+        "latency_wiener_merge_ms": [
+          54427.34,
+          16516.61
+        ],
+        "latency_demosaic_ccm_ms": [
+          1103.4,
+          410.63
+        ],
+        "latency_global_tm_ms": [
+          1824.02,
+          905.54
+        ],
+        "latency_local_fusion_ms": [
+          4744.02,
+          2125.59
+        ]
+      }
+    },
+    "c3": {
+      "n_frames": 20,
+      "compared_against_c1": false,
+      "metrics": {},
+      "timing_ms": {
+        "image_shape": [
+          20,
+          3072,
+          4080
+        ],
+        "latency_end_to_end_local_ms": [
+          127846.96,
+          0.0
+        ],
+        "latency_end_to_end_global_ms": [
+          125293.54,
+          0.0
+        ],
+        "latency_alignment_ms": [
+          9733.06,
+          0.0
+        ],
+        "latency_wiener_merge_ms": [
+          109589.93,
+          0.0
+        ],
+        "latency_demosaic_ccm_ms": [
+          1477.66,
+          0.0
+        ],
+        "latency_global_tm_ms": [
+          4492.88,
+          0.0
+        ],
+        "latency_local_fusion_ms": [
+          7046.3,
+          0.0
+        ]
+      }
+    },
+    "c4": {
+      "n_frames": 20,
+      "compared_against_c1": false,
+      "metrics": {},
+      "timing_ms": {
+        "image_shape": [
+          20,
+          3072,
+          4080
+        ],
+        "latency_end_to_end_local_ms": [
+          98570.32,
+          0.0
+        ],
+        "latency_end_to_end_global_ms": [
+          96126.87,
+          0.0
+        ],
+        "latency_alignment_ms": [
+          9643.33,
+          0.0
+        ],
+        "latency_wiener_merge_ms": [
+          80566.13,
+          0.0
+        ],
+        "latency_demosaic_ccm_ms": [
+          1517.49,
+          0.0
+        ],
+        "latency_global_tm_ms": [
+          4399.91,
+          0.0
+        ],
+        "latency_local_fusion_ms": [
+          6843.37,
+          0.0
+        ]
+      }
+    },
+    "c5": {
+      "n_frames": 20,
+      "compared_against_c1": false,
+      "metrics": {},
+      "timing_ms": {
+        "image_shape": [
+          20,
+          3072,
+          4080
+        ],
+        "latency_end_to_end_local_ms": [
+          98226.8,
+          0.0
+        ],
+        "latency_end_to_end_global_ms": [
+          95693.07,
+          0.0
+        ],
+        "latency_alignment_ms": [
+          9715.73,
+          0.0
+        ],
+        "latency_wiener_merge_ms": [
+          79889.64,
+          0.0
+        ],
+        "latency_demosaic_ccm_ms": [
+          1468.29,
+          0.0
+        ],
+        "latency_global_tm_ms": [
+          4619.41,
+          0.0
+        ],
+        "latency_local_fusion_ms": [
+          7153.14,
+          0.0
+        ]
+      }
+    }
+  },
+  "runtime": {
+    "hardware": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel (12 CPUs)",
+    "warmup_discarded": true,
+    "n_runs": 5
+  }
+}
